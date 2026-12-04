@@ -1,0 +1,9 @@
+overlay: 1.0.0
+info:
+  title: V2 API reference
+  version: 1.0.0
+actions:
+  # Nest's versioned operation IDs end in _v1 or _v2. Keep new V2 operations
+  # automatic while excluding V1 without maintaining an endpoint allowlist.
+  - target: "$.paths.*[?match(@.operationId, '.*_v1')]"
+    remove: true
