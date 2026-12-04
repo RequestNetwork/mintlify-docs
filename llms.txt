@@ -105,7 +105,7 @@ When the payer pays from a different chain/token than the merchant's destination
 ## Complete link index
 
 Full-text docs (every page, concatenated): https://docs.request.network/llms-full.txt
-OpenAPI v2 spec: https://docs.request.network/api-reference/openapi.v2.json
+Live OpenAPI spec (V1 and V2): https://api.request.network/open-api/openapi.json
 
 ### Use Cases
 
@@ -158,7 +158,7 @@ OpenAPI v2 spec: https://docs.request.network/api-reference/openapi.v2.json
 - [Secure payments reference](https://docs.request.network/api-reference/secure-payments.md): Generate secure payment URLs, retrieve payment metadata, and get executable calldata.
 - [Webhooks reference](https://docs.request.network/api-reference/webhooks.md): Complete webhook implementation guide with event types, security, and retry configuration.
 - [Endpoints overview (V2)](https://docs.request.network/api-reference/endpoints-overview.md): Quick index of v2 endpoint groups.
-- [OpenAPI v2](https://docs.request.network/api-reference/openapi.v2.json): Machine-readable OpenAPI v2 spec for api.request.network.
+- [Live OpenAPI](https://api.request.network/open-api/openapi.json): Machine-readable production specification containing V1 and V2. The endpoint reference displays V2.
 
 ### Resources
 
