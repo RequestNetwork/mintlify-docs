@@ -569,7 +569,11 @@
               "api-reference/webhooks",
               {
                 "group": "Endpoints (V2)",
-                "openapi": "api-reference/openapi.v2.json",
+                "openapi": {
+                  "source": "https://api.request.network/open-api/openapi.json",
+                  "overlays": ["api-reference/v2-overlay.yaml"],
+                  "directory": "api-reference"
+                },
                 "pages": [
                   "api-reference/endpoints-overview"
                 ]
