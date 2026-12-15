@@ -433,6 +433,34 @@
     {
       "source": "/orchestrators/webhooks",
       "destination": "/api-reference/webhooks"
+    },
+    {
+      "source": "/api-reference/pay/submit-a-recurring-payment-signature",
+      "destination": "/api-features/recurring-payments"
+    },
+    {
+      "source": "/api-reference/pay/get-the-status-of-a-recurring-payment",
+      "destination": "/api-features/recurring-payments"
+    },
+    {
+      "source": "/api-reference/pay/update-a-recurring-payment",
+      "destination": "/api-features/recurring-payments"
+    },
+    {
+      "source": "/get-started/supported-chains",
+      "destination": "/resources/supported-chains-and-currencies"
+    },
+    {
+      "source": "/sdk-guides/payment/batch-payment",
+      "destination": "/api-features/batch-payments"
+    },
+    {
+      "source": "/learn-request-network/guides/batch-payment",
+      "destination": "/api-features/batch-payments"
+    },
+    {
+      "source": "/get-started/installation",
+      "destination": "/api-setup/getting-started"
     }
   ],
   "navigation": {
